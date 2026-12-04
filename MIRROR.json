@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
   "sourceRepo": "Lull-Desktop/Lull",
-  "sourceCommit": "685bf9dc4a224704a4d23e0683a115c5214a8edb",
-  "syncedAt": "2026-12-04T05:17:04.419Z",
+  "sourceCommit": "928243a15db1ea8bff6d7dae31177d9005d57b5d",
+  "syncedAt": "2026-12-04T05:23:19.493Z",
   "hashAlgorithm": "sha256(sorted relative path + NUL + file bytes + NUL)",
   "skills": [
     {
       "name": "lull-ext-create",
       "version": "0.1.0",
-      "sha256": "deb7dd117ca7050f8bd1522b32a1d2f8caa1428b5699739de6bff663df470a78"
+      "sha256": "134efc83ea034556353c4e06ce5a8819c715e636944b4a1f3f693d92b024527d"
     }
   ]
 }
